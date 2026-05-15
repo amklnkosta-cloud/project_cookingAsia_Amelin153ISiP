@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+	<title>Основные страны Азии</title>
+
+   <link rel="stylesheet" href="style1.css">
+
+<script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+</head>
+<body>
+    <header>
+        <h1>Основные страны азии</h1>
+        <button id="theme-toggle" aria-label="Переключить тему">Тёмная тема</button>
+       </header>
+    <main>
+        <nav class="menu">
+
+            <ul>
+            <li><a href="index1.html">Главная</a></li>
+                <li><a href="about1.html">Основные страны азии</a></li>
+                <li><a href="contact1.html">Блюда Азии</a></li>
+            </ul>
+        </nav>
+        <div class="card">
+   	<p><strong>Япония<strong></p>
+   		<p>Япония известна своей уникальной культурой, технологическим прогрессом и природными красотами, такими как гора Фудзи и цветущая сакура.</p>
+   		<img src="япин.webp"height="200" alt="япин">
+   	<p><strong>Китай<strong></p>
+   		<p>Китай — страна с богатой историей и разнообразным ландшафтом: от древних городов до живописных гор и современных мегаполисов.</p>
+   		<img src="кита.webp"height="200" alt="кита">
+    <p><strong>Вьетнам<strong></p>
+    	<p>Вьетнам известен своими рисовыми полями, заливом Халонг и древними городами, такими как Хойан.</p>
+    	<img src="винт.webp"height="200" alt="винт">
+    <p><strong>Индия<strong></p>
+    	<p>Индия поражает разнообразием: от величественного Тадж-Махала до ярких фестивалей и духовных практик.</p>
+    	<img src="инди.webp"height="200" alt="винт">
+      </div>
+
+
+    	</main>
+    	 <footer>
+    	 <p>&copy; Теодор</p>
+
+    </footer>
+ <script src="script1.js"></script>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+       <title>Основные страны Азии</title>
+
+   <link rel="stylesheet" href="style1.css">
+
+<script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+</head>
+<body>
+    <header>
+        <h1>Блюда азии</h1>
+        <button id="theme-toggle" aria-label="Переключить тему">Тёмная тема</button>
+       </header>
+    <main>
+        <nav class="menu">
+
+            <ul>
+            <li><a href="index1.html">Главная</a></li>
+                <li><a href="about1.html">Основные страны азии</a></li>
+                <li><a href="contact1.html">Блюда Азии</a></li>
+            </ul>
+        </nav>
+        <div class="card">
+       <p><strong>Китай</p>
+       	<p>Курица гунбао (кунгпао) — одно из самых известных китайских блюд. Готовится из нарезанной кубиками куриной грудки с зелёным луком, имбирём, перцем горошком, перцем чили и жареным во фритюре арахисом или кешью. Блюдо острое, его происхождение связывают с губернатором провинции Сычуань Дином Баозэном, который модифицировал рецепт, добавив местный перец чили и арахис.</p>
+       	<img src="куг.webp"height="200" alt="еда">
+       	<p>Мапо тофу — сычуаньское блюдо, которое входит в топ-20 самых острых блюд мира. Готовится из тофу с добавлением острого перца чили, а также других специй и ингредиентов. </p>
+       	<img src="тоф.webp"height="200" alt="еда">
+       	<p><strong>Япония</p>
+       	<p>Рамен — лапша в бульоне, где важнее всего основа и вкус умами. Хороший рамен — это прежде всего хороший бульон. Существует четыре основных типа рамена: мисо-рамен (с мисо-соусом из соевых бобов), классический рамен с солью, рамен с соевым соусом и рамен на свином бульоне. </p>
+       	<img src="рам.webp"height="200" alt="еда">
+       	<p>Суши — традиционное японское блюдо из приправленного уксусом риса (суши-мэси) и разнообразных начинок: свежей рыбы, морепродуктов или овощей. Самые популярные виды — нигири (комочек риса с куском рыбы) и маки (рулетики из риса, рыбы и других добавок, за рубежом известные как «роллы»).</p>
+       	<img src="сущи.webp"height="200" alt="еда">
+       	<p><strong>Индия</p>
+       	<p>Карри — группа блюд, которые приправляют одноимённой смесью пряностей. Обычно подаётся в виде густого соуса к рису или пресной лепёшке. Может готовиться на основе овощей, мяса, рыбы.</p>
+       	<img src="ка.webp"height="200" alt="еда">
+      </div>
+
+
+       </main>
+        <footer>
+        <p>&copy; Теодор</p>
+
+    </footer>
+ <script src="script1.js"></script>
+</html>
